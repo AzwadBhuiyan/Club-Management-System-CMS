@@ -49,7 +49,7 @@ Sign in as `admin@example.com`, `chess@example.com` (club admin), `facilities@ex
 
 ## Looking back
 
-The code is still as we handed it in. It showed the idea well, but I would not let anyone use it like this. With what I know about security now, I would change these first:
+The code is still as we handed it in. It showed the idea well, but nobody should use it like this. From a security point of view, these come first:
 
 1. **Passwords are stored and compared as plain text.** Laravel hashes them with one line. We did that for sign-up requests, and then not at login.
 2. **Pages trust the menu.** A student does not see the admin links, but the addresses behind them never check the role.
@@ -57,7 +57,7 @@ The code is still as we handed it in. It showed the idea well, but I would not l
 4. **Deleting works through a plain link,** so another website could trigger it.
 5. **Every club has its own database table.** One table of members with a club column would do.
 
-I fixed the same kind of access problems, with tests, in an older project: [Lost and Found](https://github.com/AzwadBhuiyan/Lost-And-Found).
+An older project shows the same kind of access problems fixed, with tests: [Lost and Found](https://github.com/AzwadBhuiyan/Lost-And-Found).
 
 ## Team
 
