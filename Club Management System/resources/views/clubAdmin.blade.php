@@ -41,30 +41,30 @@
               <tbody>
                 <tr>
                   <th scope="row">1</th>
-                  <td>1820713</td>
-                  <td>Azwad</td>
-                  <td>azwad@gmail.com</td>
-                  <td>01938123123</td>
+                  <td>4001</td>
+                  <td>First Student</td>
+                  <td>student1@example.com</td>
+                  <td>01700000001</td>
 
                   <td>Member</td>
 
                 </tr>
                 <tr>
                   <th scope="row">2</th>
-                  <td>1830723</td>
-                  <td>Rahat</td>
-                  <td>rahat@gmail.com</td>
-                  <td>0172123123</td>
+                  <td>4002</td>
+                  <td>Second Student</td>
+                  <td>student2@example.com</td>
+                  <td>01700000002</td>
 
                   <td>Vice President</td>
 
                 </tr>
                 <tr>
                   <th scope="row">3</th>
-                  <td>2020713</td>
-                  <td>Arko</td>
-                  <td>arko@gmail.com</td>
-                  <td>01548123123</td>
+                  <td>4003</td>
+                  <td>Third Student</td>
+                  <td>student3@example.com</td>
+                  <td>01700000003</td>
 
                   <td>President</td>
 
